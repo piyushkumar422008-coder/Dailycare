@@ -1,0 +1,17 @@
+{
+  "appId": "com.dailycare.app",
+  "appName": "DailyCare",
+  "webDir": "dist",
+  "backgroundColor": "#F5F6F2",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#F5F6F2",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    }
+  }
+}
